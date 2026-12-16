@@ -1,20 +1,10 @@
-import {describe, it, expect, beforeAll, afterEach} from "@jest/globals";
-import {Logger} from "@kearisp/cli";
+import {describe, it, expect} from "@jest/globals";
 import OS from "os";
 import Path from "path";
 import {isSensitivePath} from "./isSensitivePath";
 
 
 describe("isSensitivePath", (): void => {
-    beforeAll((): void => {
-        Logger.mute();
-    });
-
-    afterEach((): void => {
-        Logger.debug("-".repeat(10));
-        Logger.mute();
-    });
-
     it("should treat the filesystem root as sensitive", (): void => {
         expect(isSensitivePath(Path.parse(Path.resolve("/")).root)).toBeTruthy();
     });
