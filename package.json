@@ -1,7 +1,7 @@
 {
     "name": "@wocker/helpers",
     "type": "commonjs",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "author": "Kris Papercut <krispcut@gmail.com>",
     "description": "Helpers for @wocker",
     "license": "MIT",

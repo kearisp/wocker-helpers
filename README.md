@@ -8,7 +8,7 @@
 
 [![npm total downloads](https://img.shields.io/npm/dt/@wocker/helpers.svg)](https://www.npmjs.com/package/@wocker/helpers)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/@wocker/helpers)](https://bundlephobia.com/package/@wocker/helpers)
-![Coverage](https://gist.githubusercontent.com/kearisp/f17f46c6332ea3bb043f27b0bddefa9f/raw/coverage-wocker-helpers-latest.svg)
+[![Coverage](https://gist.githubusercontent.com/kearisp/f17f46c6332ea3bb043f27b0bddefa9f/raw/coverage-wocker-helpers-latest.svg)](https://github.com/kearisp/wocker-helpers/actions/workflows/publish-latest.yml)
 
 
 ## Usage
