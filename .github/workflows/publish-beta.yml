@@ -34,7 +34,7 @@ jobs:
             uses: kearisp/wocker-area/.github/actions/prerelease-tag@master
 
           - name: Setup ${{ steps.prerelease.outputs.tag }} version
-            uses: kearisp/npm-version-action@v0.0.3
+            uses: kearisp/npm-version-action@v0.0.4
             with:
                 tag: ${{ steps.prerelease.outputs.tag }}
 
